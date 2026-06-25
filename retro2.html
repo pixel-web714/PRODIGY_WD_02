@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Stopwatch</title>
+    <link rel="stylesheet" href="retro2_style.css">
+</head>
+<body>
+
+    <div class="stopwatch-card">
+      
+        <button class="node-btn top-left" onclick="toggleLight()"></button>
+        <button class="node-btn bottom-left"></button>
+        <button class="node-btn bottom-right"></button>
+
+        <div class="retro-accent-frame">
+            <div class="lcd-screen" id="lcdPanel">
+                <div class="lcd-meta">
+                    <span id="lap-status">LAP 00</span>
+                    <span>CHRONO</span>
+                </div>
+                <div class="lcd-time">
+                    <span id="display">00:00:00</span>
+                    <span id="ms-display">00</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="control-cluster">
+          
+            <button id="startBtn" class="btn btn-start" onclick="startPause()">Start</button>
+            <button id="lapBtn" class="btn btn-lap" onclick="recordLap()">Lap</button>
+            <button id="resetBtn" class="btn btn-reset" onclick="resetStopwatch()">Reset</button>
+        </div>
+
+        <div class="lap-box">
+            <table id="lapTable">
+                <tbody id="lapRows"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="retro2_script.js"></script>
+</body>
+</html>
